@@ -1,1 +1,2 @@
-# Maxi-AI
+# Maxi
+Ai powered tool
